@@ -1,5 +1,0 @@
-CREATE TABLE IF NOT EXISTS ingredients(id INTEGER PRIMARY KEY, inci TEXT UNIQUE, func TEXT,
-  water TEXT, biodeg TEXT, tox TEXT, note TEXT, source TEXT);
-CREATE TABLE IF NOT EXISTS aliases(alias TEXT PRIMARY KEY, ingredient_id INTEGER REFERENCES ingredients(id));
-CREATE TABLE IF NOT EXISTS scans(id INTEGER PRIMARY KEY, created TEXT DEFAULT CURRENT_TIMESTAMP,
-  product_name TEXT, matched INTEGER, total INTEGER, score INTEGER);
